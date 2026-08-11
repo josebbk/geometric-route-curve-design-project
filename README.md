@@ -1,4 +1,4 @@
-# geometric-route-curve-design-project
+# Geometric Route Curve Design Project
 
 This project is designed to support the teaching and practical application of *route surveying* techniques, specifically the geometric design and computation of **horizontal circular curves**. It targets university-level civil engineering students and instructors for educational use, as well as professional use in preliminary design.
 
